@@ -46,7 +46,7 @@ main {
 .text-link span { margin-left: 8px; color: var(--yellow); }
 
 .hero-art { position: relative; min-height: 610px; background: #bd2931; overflow: hidden; }
-.sun-grid { position: absolute; inset: 0; opacity: .16; background-image: linear-gradient(rgba(255,255,255,.5) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.5) 1px, transparent 1px); background-size: 44px 44px; mask-image: radial-gradient(circle at 54% 48%, black 15%, transparent 70%); }
+.sun-grid { position: absolute; inset: 0; opacity: .16; background-image: linear-gradient(rgba(255,255,255,.5) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.5) 1px, transparent 1px); background-size: 44px 44px; -webkit-mask-image: radial-gradient(circle at 54% 48%, black 15%, transparent 70%); mask-image: radial-gradient(circle at 54% 48%, black 15%, transparent 70%); }
 .orbit { position: absolute; border: 1px solid rgba(255,255,255,.22); border-radius: 50%; }
 .orbit-one { width: 520px; height: 520px; left: 6%; top: 50%; transform: translateY(-50%); }
 .orbit-two { width: 390px; height: 390px; left: 16%; top: 50%; transform: translateY(-50%); }
